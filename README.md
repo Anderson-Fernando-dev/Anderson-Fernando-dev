@@ -42,7 +42,7 @@ src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/kotlin/kotlin-ori
 
 <img align ="left" alt="github Stats" height="200px"
 style="padding-right:10px;"
-src="https://github-readme-stats.vercel.app/api?username=Anderson-Fernando-dev&show_icons=true&theme=dracula&locale=pt-pt&include_all_commits=true"
+src="https://github-readme-stats.vercel.app/api?username=Anderson-Fernando-dev&show_icons=true&theme=dracula&locale=pt-pt"
 />
 
 
